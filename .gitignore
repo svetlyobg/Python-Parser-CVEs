@@ -158,3 +158,12 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# Generated outputs of the CVE scripts
+/[A-Z][a-z][a-z].txt
+Combined-Script/List1.txt
+Combined-Script/unique_cves_parsed_from_pdf.txt
+Combined-Script/Compared-*.txt
+cve_details.csv
+RMM-Vulnerabilities.html
+
