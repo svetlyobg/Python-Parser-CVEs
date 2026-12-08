@@ -102,7 +102,7 @@
 </head>
 <body>
 
-<h1>CVE CVE Analyzer</h1>
+<h1>CVE Analyzer</h1>
 <p class="subtitle">
   Upload your <strong>RMM.HTML</strong> export from the CVE platform + an optional CVE list —
   applies the CVE_Vulnerabilities.js field mapping and exports a combined Excel report.
@@ -553,7 +553,7 @@ function appendSheet(wb, rows, cols, name) {
 function buildSummarySheet(htmlCVEs, kevList, kevCount, sevCount, remCount, matchStat) {
   const s = xCell, w = C.white, hb = C.headerBg, hf = C.headerFg, bk = C.black;
   const rows = [];
-  rows.push([s('CVE CVE Combined Report — Summary', true, hb, hf, 'left'), s('',false,hb), s('',false,hb)]);
+  rows.push([s('CVE Combined Report — Summary', true, hb, hf, 'left'), s('',false,hb), s('',false,hb)]);
   rows.push([s('Report Date', false, w, bk), s(new Date().toLocaleDateString('en-GB'), false, w, bk, 'center'), s('',false,w)]);
   rows.push([s('Total CVEs in RMM.HTML', true, w, bk), s(htmlCVEs.length, true, w, bk, 'center'), s('',false,w)]);
   rows.push([s(''),s(''),s('')]);
