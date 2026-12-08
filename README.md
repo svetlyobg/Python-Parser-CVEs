@@ -9,6 +9,8 @@
 ![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/)
 
+![CVE Analyzer screenshot (demo data)](docs/screenshot.png)
+
 [Български](#български) · [English](#english)
 
 ---
